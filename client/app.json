@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "FitVerse",
+    "slug": "FitVerse-gym",
+    "scheme": "FitVerse",
+    "version": "1.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A1F44"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.FitVerse.gymapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A1F44"
+      },
+      "package": "com.FitVerse.gymapp"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a8a67e19-8c7c-498e-8129-3d0ca59ed746"
+      }
+    }
+  }
+}
